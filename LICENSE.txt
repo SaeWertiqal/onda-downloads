@@ -1,0 +1,76 @@
+ONDA · Licencia de uso y redistribución gratuita · v1
+Copyright © 2026 Sae · saework11@gmail.com
+18 de diciembre de 2026 · Español / English
+
+1. Sae te concede un permiso gratuito, mundial y no exclusivo para instalar,
+ejecutar y probar la versión de Onda que incluye esta licencia. Puedes hacer
+copias de seguridad, comunicar fallos y compartir el ZIP oficial completo,
+sin cambios y sin cobrar por él. Conserva esta licencia, los avisos y todos
+los componentes del paquete. Cada destinatario recibe de Sae los mismos
+permisos mientras cumpla estas condiciones.
+
+2. Salvo permiso escrito de Sae, no se autoriza modificar el código propio,
+los binarios propios o las funciones de Onda, crear o distribuir versiones
+derivadas, distribuir su código fuente propio, vender el programa ni
+incluirlo en otro producto o instalador. Puedes usar los ajustes normales
+de la aplicación y crear tus listas. Puedes identificar el programa y
+mostrar su interfaz para reseñas o informes de errores. El permiso para
+usar el nombre, logo y diseños originales se limita a esos fines y al uso
+y distribución autorizados. No te presentes como editor oficial.
+
+3. Estas condiciones solo afectan a los elementos propios de Sae. Los
+componentes de terceros se rigen por sus licencias, que prevalecen para
+ellos. Nada aquí limita derechos irrenunciables ni actos permitidos por
+la ley aplicable pese a estas condiciones. En particular, puedes modificar
+y sustituir las bibliotecas LGPL compatibles y practicar ingeniería
+inversa para depurar esas modificaciones. Se mantienen todos los permisos
+de redistribución de los componentes de terceros bajo sus propias licencias.
+Consulta licencias/licencias.txt en el paquete de Windows.
+
+4. Esta versión no requiere suscripción, cuenta ni pago. Sae puede ofrecer
+otras versiones o funciones opcionales de pago con condiciones separadas.
+Esto no cambia los permisos de esta copia. No se garantiza acceso gratuito
+a futuras novedades, soporte o actualizaciones. No hay cobros automáticos.
+
+5. Es una versión de prueba y se ofrece tal cual, sin garantías en la medida
+permitida por la ley. Conserva copias de seguridad. La licencia no concede
+derechos sobre música ajena. Si no aceptas estas condiciones, no uses ni
+redistribuyas Onda al amparo de esta licencia. Se reservan los derechos
+no concedidos expresamente, con las excepciones del apartado 3.
+
+ONDA · Free use and redistribution license · v1
+Copyright © 2026 Sae · December 18, 2026
+
+1. Sae grants you a worldwide, royalty-free, non-exclusive license to
+install, run and test the version of Onda supplied with this license.
+You may make backups, report bugs and share the complete, unchanged
+official ZIP at no charge. Keep this license, notices and all package
+components. Each recipient receives these permissions directly from Sae
+while complying with these terms.
+
+2. Without written permission from Sae, you may not modify Onda's own
+code, binaries or features, create or distribute derivatives, distribute
+its proprietary source code, sell the software or bundle it in another
+product or installer. Normal settings and playlist creation are allowed.
+You may identify Onda and show its interface in reviews and bug reports.
+Use of the name, logo and original artwork is limited to these purposes
+and authorized use and sharing. Do not claim to be the official publisher.
+
+3. These terms cover only Sae's own material. Third-party licenses govern
+and take precedence for their respective components. Nothing here limits
+mandatory rights or acts allowed by applicable law despite these terms.
+In particular, you may modify and replace LGPL libraries with compatible
+versions and reverse engineer the combined work to debug those changes.
+All rights to redistribute third-party components under their own licenses
+remain intact. See licencias/licencias.txt in the Windows package.
+
+4. This version requires no subscription, account or payment. Sae may offer
+other versions or optional paid features on separate terms. This does not
+change the permissions for this copy. Free access to future features,
+support or updates is not guaranteed. There are no automatic charges.
+
+5. This test version is provided as is, without warranties to the extent
+permitted by law. Keep backups. No rights to third-party music are granted.
+If you do not accept these terms, do not use or redistribute Onda under
+this license. All rights not expressly granted are reserved, subject to
+section 3.

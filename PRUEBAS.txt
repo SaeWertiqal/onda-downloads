@@ -1,0 +1,37 @@
+ONDA 0.3.3 · Prueba con amigos / Friends beta
+Antes de abrir el programa, lee LICENSE.txt y README.txt. Extrae todo
+el ZIP en una carpeta nueva. Windows 11 x64 con WebView2. No hace falta
+instalar herramientas de desarrollo ni activar puertos de depuración.
+Si ya usas Onda, cierra la otra versión. Las versiones pueden compartir
+listas guardadas en el mismo usuario de Windows. Evita borrar datos.
+Si el antivirus alerta, detente y avisa a Sae. No desactives protecciones.
+
+Prueba de cinco minutos
+1. Baja el volumen. Elige dos MP3 que puedas usar con Ctrl y reproduce uno.
+2. Pausa, adelanta, vuelve, cambia de pista y comprueba la repetición.
+3. Abre una carpeta de prueba con subcarpetas. Crea una lista temporal.
+4. Cambia de tema e idioma. Prueba Tab, Enter y Escape durante la música.
+5. Convierte un audio corto propio y comprueba el nuevo MP3 en Descargas.
+   Escucha el resultado. Comprueba si hubo silencios, cortes o distorsión.
+
+Copia este bloque si encuentras un error. Envíalo a Sae en privado.
+Versión de Onda: 0.3.3
+Windows, resolución y escala:
+Acción y pasos para repetirla:
+Qué esperaba / qué ocurrió:
+Frecuencia y formato de audio:
+¿Ocurre al reiniciar?:
+No adjuntes música, nombres personales, rutas, contraseñas ni registros
+completos. Recorta las capturas. No hay envío automático de informes.
+Contacto opcional: saework11@gmail.com
+
+English
+Read LICENSE.txt and README.txt. Extract the entire ZIP to a new folder.
+Close older versions. They may share saved lists. Do not clear your data.
+Stop if antivirus software flags the files. Keep protections on.
+At low volume try two MP3s, seek, pause, repeat and skip. Open a test
+folder, create a playlist, switch themes and language, and try converting
+a short recording you own. Listen for glitches. Report the version,
+Windows version, display scaling, steps, expected and actual results,
+audio format and frequency privately to Sae. Omit paths, music, personal
+information and raw logs. Reports are manual.
