@@ -1,9 +1,10 @@
-ONDA 0.5.0 · Beta · Guía de prueba / Test guide
+ONDA 0.6.0 · Beta · Guía de prueba / Test guide
 Antes de abrir el programa, lee LICENSE.txt y README.txt. Extrae todo
 el ZIP en una carpeta nueva. Windows 11 x64 con WebView2. No hace falta
 instalar herramientas de desarrollo ni activar puertos de depuración.
-Si ya usas Onda, cierra la otra versión. Las versiones pueden compartir
-listas guardadas en el mismo usuario de Windows. Evita borrar datos.
+Si ya usas Onda, cierra la otra versión. Las versiones comparten la
+biblioteca del mismo usuario de Windows. La 0.6.0 la adapta y la 0.5.0 ya no
+puede abrirla; antes guarda una copia. Cómo volver, en README.txt.
 Si el antivirus alerta, detente y avisa a Sae. No desactives protecciones.
 
 Prueba de cinco minutos
@@ -18,13 +19,15 @@ Prueba de cinco minutos
    y pulsa Guardar. Cambia de visualizador con su botón. Cierra y vuelve a abrir.
    Con el botón junto al volumen prueba la velocidad y el tono, primero por
    separado y luego a la vez. Escucha voces y batería: di si suenan raras.
-4. Cambia de estilo, paleta, modo, letra, fondo e idioma. Cierra y vuelve a
+   Marca tres favoritas y busca por artista. Cierra y vuelve a abrir.
+4. En Ajustes, Apariencia, prueba dos temas de la Colección Onda y pulsa
+   "Deshacer cambio". Cambia de estilo, paleta, modo, letra, fondo e idioma. Cierra y vuelve a
    abrir: deben seguir igual. Prueba Tab, Enter y Escape durante la música.
 5. Convierte un audio corto propio y comprueba el nuevo MP3 en Descargas.
    Escucha el resultado: suena a velocidad y tono normales. Comprueba si hubo silencios, cortes o distorsión.
 
 Copia este bloque si encuentras un error. Envíalo a Sae en privado.
-Versión de Onda: 0.5.0
+Versión de Onda: 0.6.0
 Windows, resolución y escala:
 Acción y pasos para repetirla:
 Qué esperaba / qué ocurrió:
@@ -36,11 +39,13 @@ Contacto opcional: saework11@gmail.com
 
 English
 Read LICENSE.txt and README.txt. Extract the entire ZIP to a new folder.
-Close older versions. They may share saved lists. Do not clear your data.
+Close older versions. They share the library: 0.6.0 adapts it and 0.5.0 can no
+longer open it, but a copy is saved first (see README.txt).
 Stop if antivirus software flags the files. Keep protections on.
 At low volume try two MP3s, seek, pause, repeat and skip. Open a test
 folder twice (no repeats expected), create a playlist, close and reopen, switch themes and
-language (they should still be there when you reopen Onda), try a design in Settings > Layout, change speed and pitch, change the
+language (they should still be there when you reopen Onda), try a design in Settings > Layout, change speed and pitch, mark favorites, try two themes from the Onda
+collection and undo, change the
 visualizer with the button in its corner, and try converting
 a short recording you own. Listen for glitches. Report the version,
 Windows version, display scaling, steps, expected and actual results,
